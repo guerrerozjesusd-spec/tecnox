@@ -1,0 +1,9 @@
+{
+  "name": "tecnox",
+  "private": true,
+  "scripts": {
+    "start": "npm run backend",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend run dev -- --host 0.0.0.0"
+  }
+}
